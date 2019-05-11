@@ -13,9 +13,24 @@ response
 ```
 {
   [
-    {"message": "text1"},
-    {"message": "text2"},
-    {"message": "text3"},
+    {
+      "message": "text1",
+      "bg": "cafe",
+      "girl": false,
+      "pose": "default"
+    },
+    {
+      "message": "text1",
+      "bg": "cafe",
+      "girl": true,
+      "pose": "default"
+    },
+    {
+      "message": "text1",
+      "bg": "cafe",
+      "girl": true,
+      "pose": "default"
+    },    
     {
       "message": "text4",
       "choices": [
@@ -50,9 +65,24 @@ response
 ```
 {
   [
-    {"message": "text1"},
-    {"message": "text2"},
-    {"message": "text3"},
+    {
+      "message": "text1",
+      "bg": "cafe",
+      "girl": false,
+      "pose": "default"
+    },
+    {
+      "message": "text1",
+      "bg": "cafe",
+      "girl": true,
+      "pose": "default"
+    },
+    {
+      "message": "text1",
+      "bg": "cafe",
+      "girl": true,
+      "pose": "default"
+    },  
     {
       "message": "text4",
       "choices": [
