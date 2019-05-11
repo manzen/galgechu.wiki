@@ -6,7 +6,7 @@ method GET
 
 request
 
-`http://example.com/api/girls/message/girl_id`
+`http://example.com/api/girls/girl_id/message/message_id`
 
 response
 
