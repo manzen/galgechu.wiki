@@ -49,14 +49,14 @@ method POST
 
 request
 
-`http://example.com/api/girls/answer`
+`http://example.com/api/boys/1/answer`
 
 params
 
 ```
 {
-  "girl_id": 1,
   "boy_id": 1,
+  "girl_id": 1,
   "message_id": 1,
   "answer": "a"
 }
