@@ -94,3 +94,19 @@ response
   ]
 }
 ```
+
+ポーズ種類
+```
+* angry
+* ng
+* shine
+* thinking
+* default
+```
+
+
+背景種類
+```
+* cafe
+* aquarium
+```
