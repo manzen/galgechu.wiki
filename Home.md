@@ -6,7 +6,7 @@ method GET
 
 request
 
-`http://example.com/user/message/girl_id`
+`http://example.com/api/girls/message/girl_id`
 
 response
 
@@ -49,7 +49,7 @@ method POST
 
 request
 
-`http://example.com/user/answer`
+`http://example.com/api/girls/answer`
 
 params
 
