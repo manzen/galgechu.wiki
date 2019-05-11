@@ -55,7 +55,8 @@ params
 
 ```
 {
-  "girl_id": "cxnqwifq8Agd7gdq",
+  "girl_id": "1",
+  "message_id": "1",
   "answer": "a"
 }
 ```
