@@ -56,6 +56,7 @@ params
 ```
 {
   "girl_id": 1,
+  "boy_id": 1,
   "message_id": 1,
   "answer": "a"
 }
