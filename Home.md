@@ -87,11 +87,14 @@ response
     },  
     {
       "message": "text4",
-      "choices": [
-        "A. sampleA",
-        "B. sampleB",
-        "C. sampleC",
-      ],
+      "scenario_id": "1",
+      "message": "どのプランを提案しますか？",
+      "bg": "cafe",
+      "girl": true,
+      "pose": "thinking",
+      "choice1": "A. 遊園地",
+      "choice2": "B. 水族館",
+      "choice3": "C. 映画館"
     },
   ]
 }
