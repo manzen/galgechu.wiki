@@ -49,7 +49,7 @@ method POST
 
 request
 
-`http://example.com/api/boys/1/answer`
+`http://example.com/api/boys/answer`
 
 params
 
